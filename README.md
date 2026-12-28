@@ -14,6 +14,7 @@ M.S. student in Artificial Intelligence at NJIT (expected May 2027) and student 
 - **Evaluation under shift:** testing on data the model has never seen, with leakage checks, simple baselines and intervals.
 - **Learning with expensive simulators:** surrogate models and reinforcement learning when each real evaluation takes hours.
 - **Language models:** tool use without native function calling, and models that say when they aren't sure.
+- **AI safety (current reading):** misalignment, reward misspecification, and whether AI systems can reliably check each other's work.
 
 ## Selected research
 

@@ -1,22 +1,69 @@
-<h1 align="center">Hi 👋 My name is Daniel Jeun</h1>
+# Daniel Jeun
 
-<p align="center">
-  I'm an AI/ML Engineer.
-</p>
+**Machine learning research and the engineering behind it.** I study where ML systems fail, why, and which fixes still hold once you count their cost.
 
-* 🌍  I'm based in New York City
-* ✉️  You can contact me at [danijeun@gmail.com](mailto:danijeun@gmail.com)
+M.S. student in Artificial Intelligence at NJIT (expected May 2027) and student researcher at the AIM Lab, NJIT. Previously at the Qatar Computing Research Institute.
 
-### Skills
+[Website](https://danijeun.com) · [Resume](https://danijeun.com/Daniel_Jeun_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/danijeun) · [Email](mailto:danijeun@gmail.com)
 
+> Looking for **research engineer and research scientist roles** in AI/ML, summer and full time.
 
-<p align="left">
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" title="Python"/></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" title="C"/></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" title="TypeScript"/></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" title="JavaScript"/></a><a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/gnubash.svg" width="36" height="36" alt="GNU Bash" title="GNU Bash"/></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" title="CSS3"/></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored-dark.svg" width="36" height="36" alt="NextJs" title="NextJs"/></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" title="NodeJS"/></a><a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" width="36" height="36" alt="Fast API" title="Fast API"/></a><a href="https://graphql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/graphql-colored.svg" width="36" height="36" alt="GraphQL" title="GraphQL"/></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL"/></a><a href="https://supabase.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" width="36" height="36" alt="Supabase" title="Supabase"/></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" title="MongoDB"/></a><a href="https://filebase.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/filebase-colored.svg" width="36" height="36" alt="Filebase" title="Filebase"/></a><a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" width="36" height="36" alt="Google Cloud" title="Google Cloud"/></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux" title="Linux"/></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" title="Docker"/></a><a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/pytorch-colored.svg" width="36" height="36" alt="PyTorch" title="PyTorch"/></a>
-</p>
+## Research interests
 
+- **Retrieval and vector search:** what average recall hides, and what happens when real queries don't look like the indexed data.
+- **Evaluation under shift:** testing on data the model has never seen, with leakage checks, simple baselines and intervals.
+- **Learning with expensive simulators:** surrogate models and reinforcement learning when each real evaluation takes hours.
+- **Language models:** tool use without native function calling, and models that say when they aren't sure.
 
-### Socials
+## Selected research
 
-<p align="left"> <a href="https://www.github.com/danijeun" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="Github" title="Github" /> </picture> </a> <a href="http://www.instagram.com/danijeun_" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" alt="Instragram" title="Instragram" /> </picture> </a> <a href="https://www.linkedin.com/in/danijeun" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a> <a href="https://www.x.com/dnijeun" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" alt="Twitter" title="Twitter" /> </picture> </a></p>
+### [When nearest neighbor search fails in high dimensions](https://github.com/danijeun/vector-search-failure-modes)
 
+*With Akhilesh Kocherla, 2026. [Report](https://github.com/danijeun/vector-search-failure-modes/blob/main/reports/final_report.pdf) · [Code](https://github.com/danijeun/vector-search-failure-modes)*
 
+Exact search, LSH and HNSW across 118 controlled settings, on synthetic data and on Cohere and OpenAI embeddings.
+
+- Intrinsic dimension predicts failure. The number of columns does not.
+- Real user questions need about twice the HNSW search effort of held out passages, and the gap grows with the collection.
+- Starting the search at the true nearest neighbor adds only about 0.01 recall on real data. The likelier problem is that the true neighbors of hard queries are barely linked to each other.
+- **Negative result:** our graph fixes raised recall from 0.902 to as much as 0.949 at the same search setting, then lost the gain at equal speed.
+
+<a href="https://github.com/danijeun/vector-search-failure-modes"><img src="https://raw.githubusercontent.com/danijeun/vector-search-failure-modes/main/results/week4/fig_paths.png" alt="Three charts. A better starting point barely changes HNSW recall, recall rises with the number of links among the true neighbors, and reducing hubness leaves recall unchanged." width="820"></a>
+
+### [Calibrating a weather model with surrogate assisted RL](https://github.com/danijeun/Surrogate-Assisted-Soft-Actor-Critic-for-Steering-WRF-Solar-Microphysics-Parameters)
+
+*With Husain Attarwala, Paridhi Bhardwaj and Irfan Rathore, advised by Prof. Chase Wu, 2026. [Code](https://github.com/danijeun/Surrogate-Assisted-Soft-Actor-Critic-for-Steering-WRF-Solar-Microphysics-Parameters)*
+
+Soft Actor-Critic trained against a probabilistic neural surrogate of WRF-Solar, with one real simulation of about three hours per loop, run on an HPC cluster with SLURM.
+
+- Best RMSE of 65.05 W/m² against ARM observations, compared with 65.21 for the best of 20 Latin Hypercube samples. The margin is small.
+- The more useful output is the map of the response surface, including a sharp cliff at low droplet dispersion, and a record of what went wrong in the training runs.
+
+### [Football without xG](https://github.com/danijeun/football_without_xg)
+
+*With Nidhi Sakpal and Bhavyaa Saxena, 2026. [Report](https://github.com/danijeun/football_without_xg/blob/main/reports/milestone4/Milestone4_Report.pdf) · [Code](https://github.com/danijeun/football_without_xg)*
+
+A public dataset lost 165 of its 267 columns mid season. We measured how much of the lost signal can be rebuilt, always testing on a season the model never saw. I built the expected goals models and the data harmonization.
+
+- Recovered expected goals with R² 0.867, against 0.701 for a shot count baseline.
+- Player position does not come back: macro F1 0.701, against 0.911 with every column.
+
+## Research engineering
+
+| Project | What it is |
+|---|---|
+| [Fanar MCP](https://github.com/danijeun/fanar-mcp-app) | Tool calling through prompting for an Arabic language model that has no native support, from my QCRI internship and a hackathon. The [server](https://github.com/danijeun/fanar-mcp-server) is [on npm](https://www.npmjs.com/package/@danijeun/fanar-mcp-server). |
+| [Heirloom](https://github.com/danijeun/heirloom) | Claude transcribes handwritten family documents and flags the words it isn't sure of, so an elder can correct them. Hackathon team project. |
+| [Foresee](https://github.com/danijeun/foresee-app) | AutoML web app that goes from a CSV to trained models and a PDF report. Team project. |
+| [Credit default pipeline](https://github.com/danijeun/credit-card-default-classification) | Credit risk models in R, reported by seven agents where none checks its own output. |
+| [WRF visualization](https://github.com/danijeun/wrf-visualization-app) | Streamlit and xarray app for comparing weather simulations with observations. |
+
+## Tools
+
+**ML and data:** Python, PyTorch, scikit-learn, FAISS, hnswlib, XGBoost, NumPy, pandas, R<br>
+**Systems:** SLURM, Docker, Linux, FastAPI, PostgreSQL, GitHub Actions<br>
+**Also:** TypeScript, React, Model Context Protocol
+
+---
+
+Off the laptop I fence épée and captain NJIT's NCAA Division I team.
